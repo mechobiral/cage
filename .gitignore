@@ -1,0 +1,7 @@
+# Build output
+/cage
+*.o
+
+# Debug and crash files
+core
+core.*
